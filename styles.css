@@ -101,7 +101,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
-    font-size: 13px;
+    font-size: 12px;
     background-color: var(--bg);
     color: var(--text);
     -webkit-font-smoothing: antialiased;
@@ -150,7 +150,7 @@ h1[id] {
     scroll-margin-top: 54px;
     padding-top: 19px;
     margin: 43px 0 15px 0;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 0.01em;
     text-align: left;
@@ -312,7 +312,7 @@ p > b:first-child,
 .topbar {
     padding-top: 19px;
     margin-bottom: 28px;
-    font-size: 13px;
+    font-size: 12px;
     color: var(--muted);
 }
 
@@ -359,7 +359,7 @@ p > b:first-child,
 .topbar-name {
     margin: 0;
     line-height: 1.2;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 0.01em;
     color: var(--section);
@@ -367,7 +367,7 @@ p > b:first-child,
 
 .topbar-title {
     margin: 0 0 11px 0;
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.5;
     color: var(--muted);
 }
@@ -420,7 +420,7 @@ p > b:first-child,
     align-items: flex-start;
     gap: 5px;
     line-height: 1.5;
-    --meta-fs: 13px;
+    --meta-fs: 12px;
     font-size: var(--meta-fs);
     color: var(--muted);
     margin-bottom: 0;
@@ -445,7 +445,7 @@ p > b:first-child,
     margin: 6px 0 2px 0;
     padding: 8px 14px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 12px;
     color: var(--text);
     background: var(--surface);
     border: 1px solid var(--border);
@@ -469,7 +469,7 @@ p > b:first-child,
     min-height: 1em;
     margin: 3px 2px 0 0;
     text-align: right;
-    font-size: 13px;
+    font-size: 12px;
     color: var(--muted);
 }
 
@@ -526,7 +526,7 @@ mark.pub-hl {
     line-height: 1.25;
 }
 .news-date {
-    font-size: 13px;
+    font-size: 12px;
     color: var(--muted);
 }
 .news-li {
@@ -582,7 +582,7 @@ mark.pub-hl {
     border-radius: 999px;
     background: transparent;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
     cursor: pointer;
     transition: background-color 0.15s ease, color 0.15s ease;
 }
