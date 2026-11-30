@@ -30,7 +30,7 @@
 
     --navbar-height: 52px;
 
-    --content-max: 634px;
+    --content-max: 600px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -488,7 +488,7 @@ mark.pub-hl {
 }
 .news-post {
     width: 100%;
-    max-width: 545px;
+    max-width: 100%;
 }
 .news-card {
     position: relative;
