@@ -212,12 +212,12 @@ const PUBLICATIONS = {
           "authors": ["Mathias Braun"],
           "title": "\\(p\\)-Harmonic gauge and the regularity of spacetime isometries",
           "venue": "arXiv preprint",
-          "details": "",
+          "details": "arXiv:2611.29643",
           "year": 2026,
           "status": "preprint",
           "url": null,
           "doi": null,
-          "arxiv": null,
+          "arxiv": "2611.29643",
           "abstract": "We show every Lorentzian metric of class $C^{k,\\alpha}$, where $k\\in\\mathbf{N}_0$ and $\\alpha\\in(0,1)$, admits local coordinates of class $C^{k+1,\\alpha}$ all of whose coordinate functions are temporal functions that are harmonic with respect to a nonlinear $p$-wave operator, where $p\\in(-\\infty,1)$. Unlike the classical wave operator, this operator is elliptic on temporal functions. As an application, we show that an isometry between Lorentzian metrics of class $C^{k,\\alpha}$ is of class $C^{k+1,\\alpha}$."
         },
         {
