@@ -1005,3 +1005,45 @@ mjx-container {
         padding-right: max(8px, env(safe-area-inset-right));
     }
 }
+
+.pub-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 2px 0;
+}
+
+.pub-topic {
+    font-family: inherit;
+    font-size: 11.5px;
+    line-height: 1.3;
+    padding: 4px 12px;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-topic:hover {
+    color: var(--text);
+}
+
+.pub-topic:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.pub-topic[aria-pressed="true"] {
+    color: var(--accent-strong);
+    background: var(--accent-soft);
+    border-color: var(--accent-soft);
+}
+
+@media (max-width: 600px), (pointer: coarse) and (max-width: 1024px) {
+    .pub-topic {
+        font-size: 13px;
+        padding: 7px 13px;
+    }
+}

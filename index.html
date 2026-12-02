@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="styles.css?v=177">
+    <link rel="stylesheet" href="styles.css?v=178">
     <!-- MathJax config must be defined before the library loads -->
     <script>
     window.MathJax = {
@@ -188,6 +188,7 @@
         <h1 id="publications"><i class="fa-solid fa-book heading-icon"></i>Publications</h1>
         <input type="search" id="pub-search" class="pub-search" autocomplete="off"
                placeholder="Filter by title, coauthor, journal, year…" aria-label="Filter publications">
+        <div id="pub-topics" class="pub-topics" role="group" aria-label="Filter by topic"></div>
         <div id="pub-count" class="pub-count" aria-live="polite"></div>
         <div id="publications-container"></div>
         <h1 id="activities"><i class="fa-solid fa-users heading-icon"></i>Activities</h1>
@@ -257,8 +258,8 @@
     </div>
 </div>
 
-<script src="publications-data.js?v=30"></script>
-<script src="publications.js?v=33"></script>
+<script src="publications-data.js?v=31"></script>
+<script src="publications.js?v=34"></script>
 <script>
 (function () {
     document.querySelectorAll('#vitae ~ ul .pub-abstract-btn').forEach(function (btn) {

@@ -204,7 +204,10 @@
     }
     return item._search;
   }
+  var activeTopic = '';
+
   function itemMatches(item, terms) {
+    if (activeTopic && !(item.topics && item.topics.indexOf(activeTopic) >= 0)) return false;
     if (!terms.length) return true;
     var t = itemSearchText(item);
     return terms.every(function (term) { return t.indexOf(term) >= 0; });
@@ -252,7 +255,7 @@
       container.appendChild(el('p', { class: 'pub-noresults', text: 'No matching publications.' }));
     }
     var countEl = document.getElementById('pub-count');
-    if (countEl) countEl.textContent = terms.length ? (shown + ' of ' + orig + ' shown') : '';
+    if (countEl) countEl.textContent = (terms.length || activeTopic) ? (shown + ' of ' + orig + ' shown') : '';
 
     if (window.MathJax && window.MathJax.typesetPromise) {
       var mathBits = Array.prototype.slice.call(container.querySelectorAll('.pub-title, .pub-ref'));
@@ -260,8 +263,30 @@
     }
   }
 
+  function buildTopics(input) {
+    var wrap = document.getElementById('pub-topics');
+    var data = window.PUBLICATIONS;
+    if (!wrap || !data || !data.topics) return;
+    var buttons = [];
+    [{ id: '', label: 'All' }].concat(data.topics).forEach(function (topic) {
+      var b = el('button', {
+        class: 'pub-topic',
+        text: topic.label,
+        attrs: { type: 'button', 'aria-pressed': topic.id === '' ? 'true' : 'false' }
+      });
+      b.addEventListener('click', function () {
+        activeTopic = topic.id && activeTopic === topic.id ? '' : topic.id;
+        buttons.forEach(function (x) { x.btn.setAttribute('aria-pressed', x.id === activeTopic ? 'true' : 'false'); });
+        render(input ? input.value : '');
+      });
+      buttons.push({ id: topic.id, btn: b });
+      wrap.appendChild(b);
+    });
+  }
+
   function init() {
     var input = document.getElementById('pub-search');
+    buildTopics(input);
     render(input ? input.value : '');
     if (input) {
       input.addEventListener('input', function () { render(input.value); });
