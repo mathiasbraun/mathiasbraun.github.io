@@ -9,11 +9,12 @@ const PUBLICATIONS = {
     "lastUpdated": "2026-08-26"
   },
   "topics": [
-    {"id": "relativity", "label": "Mathematical Relativity"},
+    {"id": "relativity", "label": "Mathematical relativity"},
     {"id": "pdes", "label": "Nonlinear PDEs"},
     {"id": "stochastic", "label": "Stochastic analysis"},
     {"id": "transport", "label": "Optimal transport"},
-    {"id": "flows", "label": "Gradient flows"}
+    {"id": "flows", "label": "Gradient flows"},
+    {"id": "geometry", "label": "Metric geometry"}
   ],
   "categories": [
     {
@@ -22,7 +23,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "vector-calculus-tamed-dirichlet",
-          "topics": ["stochastic"],
+          "topics": ["stochastic", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Vector calculus for tamed Dirichlet spaces",
           "venue": "Memoirs of the American Mathematical Society",
@@ -36,7 +37,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "causal-convergence-conditions",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Robert J. McCann"],
           "title": "Causal convergence conditions through variable timelike Ricci curvature bounds",
           "venue": "Memoirs of the European Mathematical Society",
@@ -56,7 +57,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "lorentzian-splitting-c1",
-          "topics": ["relativity", "pdes"],
+          "topics": ["relativity", "pdes", "geometry"],
           "authors": ["Mathias Braun", "Nicola Gigli", "Robert J. McCann", "Argam Ohanyan", "Clemens Sämann"],
           "title": "A Lorentzian splitting theorem for continuously differentiable metrics and weights",
           "venue": "Annals of PDE",
@@ -70,7 +71,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "exact-dalembertian-lorentz-distance",
-          "topics": ["relativity", "pdes", "transport"],
+          "topics": ["relativity", "pdes", "transport", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Exact d'Alembertian for Lorentz distance functions",
           "venue": "Calculus of Variations and Partial Differential Equations",
@@ -112,7 +113,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "finsler-timelike-ricci",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Shin-ichi Ohta"],
           "title": "Optimal transport and timelike lower Ricci curvature bounds on Finsler spacetimes",
           "venue": "Transactions of the American Mathematical Society",
@@ -126,7 +127,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "heat-kernel-lipschitz",
-          "topics": ["stochastic"],
+          "topics": ["stochastic", "geometry"],
           "authors": ["Mathias Braun", "Chiara Rigoni"],
           "title": "Heat kernel bounds and Ricci curvature for Lipschitz manifolds",
           "venue": "Stochastic Processes and their Applications",
@@ -140,7 +141,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "timelike-ricci-low-regularity",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Matteo Calisti"],
           "title": "Timelike Ricci bounds for low regularity spacetimes by optimal transport",
           "venue": "Communications in Contemporary Mathematics",
@@ -154,7 +155,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "renyi-entropy-lorentzian",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Rényi's entropy on Lorentzian spaces. Timelike curvature-dimension conditions",
           "venue": "Journal de Mathématiques Pures et Appliquées (9)",
@@ -168,7 +169,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "good-geodesics-tcd",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Good geodesics satisfying the timelike curvature-dimension condition",
           "venue": "Nonlinear Analysis",
@@ -182,7 +183,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "heat-flow-1-forms",
-          "topics": ["flows"],
+          "topics": ["flows", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Heat flow on 1-forms under lower Ricci bounds. Functional inequalities, spectral theory, and heat kernel",
           "venue": "Journal of Functional Analysis",
@@ -196,7 +197,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "heat-flow-regularity-bel",
-          "topics": ["stochastic", "flows"],
+          "topics": ["stochastic", "flows", "geometry"],
           "authors": ["Mathias Braun", "Batu Güneysu"],
           "title": "Heat flow regularity, Bismut–Elworthy–Li's derivative formula, and pathwise couplings on Riemannian manifolds with Kato bounded Ricci curvature",
           "venue": "Electronic Journal of Probability",
@@ -210,7 +211,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "ot-gradient-estimates-brownian",
-          "topics": ["stochastic", "transport"],
+          "topics": ["stochastic", "transport", "geometry"],
           "authors": ["Mathias Braun", "Karen Habermann", "Karl-Theodor Sturm"],
           "title": "Optimal transport, gradient estimates, and pathwise Brownian coupling on spaces with variable Ricci bounds",
           "venue": "Journal de Mathématiques Pures et Appliquées",
@@ -244,7 +245,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "causal-sobolev-spaces-gradient-flows",
-          "topics": ["relativity", "pdes", "flows"],
+          "topics": ["relativity", "pdes", "flows", "geometry"],
           "authors": ["Mathias Braun", "Nicola Gigli", "Robert J. McCann", "Simone Vincini"],
           "title": "Causal Sobolev spaces and gradient flows",
           "venue": "arXiv preprint",
@@ -258,7 +259,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "doubling-poincare-tamed-spaces",
-          "topics": ["stochastic"],
+          "topics": ["stochastic", "geometry"],
           "authors": ["Mathias Braun", "Chiara Rigoni", "Christian Rose", "David Tewodrose"],
           "title": "Doubling, Poincaré and Gromov–Hausdorff precompactness for tamed spaces",
           "venue": "arXiv preprint",
@@ -272,7 +273,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "timelike-ollivier-ricci",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Xue-Mei Li"],
           "title": "Timelike Ollivier–Ricci curvature",
           "venue": "arXiv preprint",
@@ -300,7 +301,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "comparison-theory-lipschitz-spacetimes",
-          "topics": ["relativity", "transport"],
+          "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Marta Sálamo Candal"],
           "title": "Comparison theory for Lipschitz spacetimes",
           "venue": "arXiv preprint",
@@ -314,7 +315,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "synthetic-gannon-lee",
-          "topics": ["relativity"],
+          "topics": ["relativity", "geometry"],
           "authors": ["Mathias Braun", "Carlo Rotolo"],
           "title": "A synthetic Gannon–Lee incompleteness theorem",
           "venue": "arXiv preprint",
@@ -328,7 +329,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "gromov-reconstruction-lorentzian",
-          "topics": ["relativity"],
+          "topics": ["relativity", "geometry"],
           "authors": ["Mathias Braun", "Clemens Sämann"],
           "title": "Gromov's reconstruction theorem and measured Gromov–Hausdorff convergence in Lorentzian geometry",
           "venue": "arXiv preprint",
@@ -342,7 +343,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "nonlinear-dalembert-comparison",
-          "topics": ["relativity", "pdes"],
+          "topics": ["relativity", "pdes", "geometry"],
           "authors": ["Tobias Beran", "Mathias Braun", "Matteo Calisti", "Nicola Gigli", "Robert J. McCann", "Argam Ohanyan", "Felix Rott", "Clemens Sämann"],
           "title": "A nonlinear d'Alembert comparison theorem and causal differential calculus on metric measure spacetimes",
           "venue": "arXiv preprint",
@@ -376,7 +377,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "vector-calculus-oberwolfach",
-          "topics": ["stochastic"],
+          "topics": ["stochastic", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Vector calculus for tamed Dirichlet spaces",
           "venue": "Oberwolfach Reports",
