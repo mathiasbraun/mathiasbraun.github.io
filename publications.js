@@ -215,7 +215,9 @@
   var activeTopic = '';
 
   function itemMatches(item, terms) {
-    if (activeTopic && !(item.topics && item.topics.indexOf(activeTopic) >= 0)) return false;
+    if (activeTopic === 'featured') {
+      if (!item.featured) return false;
+    } else if (activeTopic && !(item.topics && item.topics.indexOf(activeTopic) >= 0)) return false;
     if (!terms.length) return true;
     var t = itemSearchText(item);
     return terms.every(function (term) { return t.indexOf(term) >= 0; });
@@ -276,7 +278,7 @@
     var data = window.PUBLICATIONS;
     if (!wrap || !data || !data.topics) return;
     var buttons = [];
-    [{ id: '', label: 'All' }].concat(data.topics).forEach(function (topic) {
+    [{ id: '', label: 'All' }].concat(data.topics, [{ id: 'featured', label: 'Featured' }]).forEach(function (topic) {
       var b = el('button', {
         class: 'pub-topic',
         text: topic.label,
