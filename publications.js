@@ -9,15 +9,19 @@
     return e;
   }
 
-  function primaryUrl(item) {
+  function publishedUrl(item) {
+    if (item.status === 'preprint') return null;
     if (item.url) return item.url;
-    if (item.arxiv) return 'https://arxiv.org/abs/' + item.arxiv;
     if (item.doi) return 'https://doi.org/' + item.doi;
     return null;
   }
 
   function arxivButton(id) {
     return el('a', { class: 'pub-arxiv-btn', text: 'arXiv', href: 'https://arxiv.org/abs/' + id, attrs: { title: 'arXiv:' + id, 'aria-label': 'arXiv:' + id } });
+  }
+
+  function alphaxivButton(id) {
+    return el('a', { class: 'pub-arxiv-btn', text: 'alphaXiv', href: 'https://www.alphaxiv.org/abs/' + id, attrs: { title: 'alphaXiv:' + id, 'aria-label': 'alphaXiv:' + id } });
   }
 
   function foldWithMap(str) {
@@ -134,7 +138,7 @@
     li.appendChild(highlightFragment(item.authors.join(', '), terms));
     li.appendChild(el('br'));
 
-    const url = primaryUrl(item);
+    const url = publishedUrl(item);
     const titleEl = url
       ? el('a', { class: 'pub-title', href: url })
       : el('span', { class: 'pub-title' });
@@ -159,8 +163,9 @@
       li.appendChild(btn);
       abstractWrap = a.wrapper;
     }
-    if (item.arxiv && item.status !== 'preprint') {
+    if (item.arxiv) {
       li.appendChild(arxivButton(item.arxiv));
+      li.appendChild(alphaxivButton(item.arxiv));
     }
     li.appendChild(el('br'));
 

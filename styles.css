@@ -407,6 +407,13 @@ p > b:first-child,
     font-size: 23px;
 }
 
+.ti-alphaxiv {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
 .topbar-icons a.ti[aria-label="Email"] {
     background: var(--tile-grey);
 }
@@ -623,8 +630,12 @@ mark.pub-hl {
     padding-right: 3px;
 }
 
-.pub-title:hover {
+a.pub-title:hover {
     color: var(--link-hover);
+}
+
+span.pub-title {
+    color: var(--text);
 }
 
 .pub-ref {
@@ -841,6 +852,10 @@ mjx-container {
         font-size: 24px;
     }
 
+    .ti-alphaxiv {
+        font-size: 20px;
+    }
+
     .news-toggle {
         width: 60px;
         height: 38px;
@@ -976,6 +991,10 @@ mjx-container {
 
     .topbar-icons a.ti[aria-label="Email"] i {
         font-size: 21px;
+    }
+
+    .ti-alphaxiv {
+        font-size: 17px;
     }
 }
 
