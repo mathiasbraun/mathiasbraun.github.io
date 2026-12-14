@@ -1069,9 +1069,3 @@ mjx-container {
         padding: 7px 13px;
     }
 }
-
-.ai-note {
-    margin-top: 22px;
-    color: var(--text);
-    text-align: left;
-}
