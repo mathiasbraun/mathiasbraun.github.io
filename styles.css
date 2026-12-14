@@ -408,10 +408,7 @@ p > b:first-child,
 }
 
 .ti-alphaxiv {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: -0.03em;
+    width: 18px;
 }
 
 .topbar-icons a.ti[aria-label="Email"] {
@@ -853,7 +850,7 @@ mjx-container {
     }
 
     .ti-alphaxiv {
-        font-size: 20px;
+        width: 24px;
     }
 
     .news-toggle {
@@ -994,7 +991,7 @@ mjx-container {
     }
 
     .ti-alphaxiv {
-        font-size: 17px;
+        width: 21px;
     }
 }
 
