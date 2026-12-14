@@ -632,7 +632,7 @@ a.pub-title:hover {
 }
 
 span.pub-title {
-    color: var(--text);
+    color: color-mix(in srgb, var(--link) 45%, var(--text));
 }
 
 .pub-ref {
