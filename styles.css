@@ -653,6 +653,12 @@ span.pub-title {
     white-space: nowrap;
 }
 
+.pub-badge--featured {
+    background-color: var(--accent);
+    color: var(--on-accent);
+    border: 1px solid var(--accent);
+}
+
 .pub-badge--in-press {
     background-color: var(--accent-soft);
     color: var(--accent-strong);

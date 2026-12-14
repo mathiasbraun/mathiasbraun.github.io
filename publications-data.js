@@ -23,6 +23,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "vector-calculus-tamed-dirichlet",
+          "featured": true,
           "topics": ["stochastic", "geometry"],
           "authors": ["Mathias Braun"],
           "title": "Vector calculus for tamed Dirichlet spaces",
@@ -37,6 +38,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "causal-convergence-conditions",
+          "featured": true,
           "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Robert J. McCann"],
           "title": "Causal convergence conditions through variable timelike Ricci curvature bounds",
@@ -85,6 +87,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "elliptic-proof-splitting",
+          "featured": true,
           "topics": ["relativity", "pdes"],
           "authors": ["Mathias Braun", "Nicola Gigli", "Robert J. McCann", "Argam Ohanyan", "Clemens Sämann"],
           "title": "An elliptic proof of the splitting theorems from Lorentzian geometry",
@@ -231,6 +234,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "p-harmonic-gauge-isometries",
+          "featured": true,
           "topics": ["relativity", "pdes"],
           "authors": ["Mathias Braun"],
           "title": "\\(p\\)-Harmonic gauge and the regularity of spacetime isometries",
@@ -287,6 +291,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "radial-part-p-brownian-motion",
+          "featured": true,
           "topics": ["stochastic", "pdes"],
           "authors": ["Mathias Braun"],
           "title": "The radial part of \\(p\\)-Brownian motion",
@@ -343,6 +348,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "nonlinear-dalembert-comparison",
+          "featured": true,
           "topics": ["relativity", "pdes", "geometry"],
           "authors": ["Tobias Beran", "Mathias Braun", "Matteo Calisti", "Nicola Gigli", "Robert J. McCann", "Argam Ohanyan", "Felix Rott", "Clemens Sämann"],
           "title": "A nonlinear d'Alembert comparison theorem and causal differential calculus on metric measure spacetimes",

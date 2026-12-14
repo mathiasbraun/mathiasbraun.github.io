@@ -146,6 +146,9 @@
     li.appendChild(titleEl);
     li.appendChild(document.createTextNode(' '));
 
+    if (item.featured) {
+      li.appendChild(el('span', { class: 'pub-badge pub-badge--featured', text: 'featured' }));
+    }
     if (item.status === 'in press') {
       li.appendChild(el('span', {
         class: 'pub-badge pub-badge--' + item.status.replace(/\s+/g, '-'),
