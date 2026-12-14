@@ -170,6 +170,9 @@
       li.appendChild(arxivButton(item.arxiv));
       li.appendChild(alphaxivButton(item.arxiv));
     }
+    if (item.aiAssisted) {
+      li.appendChild(el('span', { class: 'pub-badge pub-badge--ai', text: 'AI-assisted' }));
+    }
     li.appendChild(el('br'));
 
     let ref;

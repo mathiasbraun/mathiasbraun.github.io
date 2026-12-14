@@ -234,6 +234,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "p-harmonic-gauge-isometries",
+          "aiAssisted": true,
           "featured": true,
           "topics": ["relativity", "pdes"],
           "authors": ["Mathias Braun"],
@@ -277,6 +278,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "timelike-ollivier-ricci",
+          "aiAssisted": true,
           "topics": ["relativity", "transport", "geometry"],
           "authors": ["Mathias Braun", "Xue-Mei Li"],
           "title": "Timelike Ollivier–Ricci curvature",
@@ -291,6 +293,7 @@ const PUBLICATIONS = {
         },
         {
           "id": "radial-part-p-brownian-motion",
+          "aiAssisted": true,
           "featured": true,
           "topics": ["stochastic", "pdes"],
           "authors": ["Mathias Braun"],

@@ -659,6 +659,12 @@ span.pub-title {
     border: 1px solid var(--accent);
 }
 
+.pub-badge--ai {
+    background-color: transparent;
+    color: var(--muted);
+    border: 1px dashed var(--border);
+}
+
 .pub-badge--in-press {
     background-color: var(--accent-soft);
     color: var(--accent-strong);
