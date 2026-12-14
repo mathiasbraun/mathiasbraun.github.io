@@ -16,6 +16,10 @@
     return null;
   }
 
+  function journalButton(url) {
+    return el('a', { class: 'pub-arxiv-btn', text: 'Journal', href: url, attrs: { title: 'Published version', 'aria-label': 'Published version' } });
+  }
+
   function arxivButton(id) {
     return el('a', { class: 'pub-arxiv-btn', text: 'arXiv', href: 'https://arxiv.org/abs/' + id, attrs: { title: 'arXiv:' + id, 'aria-label': 'arXiv:' + id } });
   }
@@ -138,10 +142,7 @@
     li.appendChild(highlightFragment(item.authors.join(', '), terms));
     li.appendChild(el('br'));
 
-    const url = publishedUrl(item);
-    const titleEl = url
-      ? el('a', { class: 'pub-title', href: url })
-      : el('span', { class: 'pub-title' });
+    const titleEl = el('span', { class: 'pub-title' });
     titleEl.appendChild(highlightFragment(item.title, terms));
     li.appendChild(titleEl);
     li.appendChild(document.createTextNode(' '));
@@ -157,14 +158,20 @@
     }
     let abstractWrap = null;
     if (item.abstract && item.abstract.trim()) {
-      const btn = el('span', { class: 'pub-abstract-btn', text: 'Abstract', attrs: { role: 'button', tabindex: '0', 'aria-label': 'Toggle abstract' } });
-      const a = makeAbstract(item.abstract, function (open) { btn.classList.toggle('is-open', open); }, terms);
-      btn.addEventListener('click', a.flip);
-      btn.addEventListener('keydown', function (ev) {
+      const a = makeAbstract(item.abstract, function (open) { titleEl.setAttribute('aria-expanded', open ? 'true' : 'false'); }, terms);
+      titleEl.classList.add('pub-title--toggle');
+      titleEl.setAttribute('role', 'button');
+      titleEl.setAttribute('tabindex', '0');
+      titleEl.setAttribute('aria-expanded', 'false');
+      titleEl.addEventListener('click', a.flip);
+      titleEl.addEventListener('keydown', function (ev) {
         if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); a.flip(); }
       });
-      li.appendChild(btn);
       abstractWrap = a.wrapper;
+    }
+    const url = publishedUrl(item);
+    if (url) {
+      li.appendChild(journalButton(url));
     }
     if (item.arxiv) {
       li.appendChild(arxivButton(item.arxiv));
