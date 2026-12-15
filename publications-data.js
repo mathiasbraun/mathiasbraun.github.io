@@ -233,6 +233,20 @@ const PUBLICATIONS = {
       "title": "Preprints",
       "items": [
         {
+          "id": "weighted-conformal-transformations",
+          "topics": ["relativity", "pdes", "geometry"],
+          "authors": ["Mathias Braun", "Marta Sálamo Candal"],
+          "title": "Weighted conformal transformations of metric measure spacetimes",
+          "venue": "arXiv preprint",
+          "details": "",
+          "year": 2026,
+          "status": "preprint",
+          "url": null,
+          "doi": null,
+          "arxiv": null,
+          "abstract": "In this note, we introduce the conformal transformation of a generally non-smooth metric spacetime. Our construction mirrors the smooth case and is based on the causal speed of curves, which leads to a conformal time separation function; we establish its basic properties. Within the first-order Sobolev calculus for metric measure spacetimes developed by Beran–Braun–Calisti–Gigli–McCann–Ohanyan–Rott–Sämann, we derive transformation rules for the causal speed, the maximal weak subslope and the $p$-d'Alembertian, and we show that the Sobolev-to-steepness property is preserved. We also allow the reference measure to be rescaled by a weight, and study how these objects depend on this change."
+        },
+        {
           "id": "p-harmonic-gauge-isometries",
           "aiAssisted": true,
           "featured": true,
