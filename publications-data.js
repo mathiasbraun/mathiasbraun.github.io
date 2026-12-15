@@ -234,6 +234,7 @@ const PUBLICATIONS = {
       "items": [
         {
           "id": "weighted-conformal-transformations",
+          "aiAssisted": true,
           "topics": ["relativity", "pdes", "geometry"],
           "authors": ["Mathias Braun", "Marta Sálamo Candal"],
           "title": "Weighted conformal transformations of metric measure spacetimes",
